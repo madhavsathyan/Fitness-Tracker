@@ -4,8 +4,6 @@
 
 A full-stack health and fitness tracking application with an interactive real-time dashboard.
 
-> 📚 **CA-2 Assignment** | CSR210 - Advanced Programming and Database Systems
-
 ---
 
 ## 📋 Table of Contents
@@ -316,9 +314,6 @@ Ctrl + C
 
 ## 🎓 Project Context
 
-This project was built as part of **CA-2 (Continuous Assessment)** for:
-
-- **Course:** CSR210 - Advanced Programming and Database Systems
 - **Type:** Proof of Concept / Prototype
 - **Purpose:** Demonstrate full-stack development skills
 
